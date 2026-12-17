@@ -7,17 +7,6 @@ namespace LearnPoint4Schools.Teacher
 			InitializeComponent();
 		}
 
-		private void btnWelcome_Click(object sender, EventArgs e)
-		{
-			lblStatus.Text="Κατάσταση: Το LearnPointSchools ξεκίνησε!";
-
-			MessageBox.Show(
-			"Καλωσήρθες στο LearnPoint4Schools!",
-			"Πρώτη εκτέλεση",
-			MessageBoxButtons.OK,
-			MessageBoxIcon.Information);
-			
-
-		}
+		
 	}
 }
